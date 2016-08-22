@@ -1,5 +1,5 @@
 ## 1. File Format
- #### -  C/C++ file
+ - ####C/C++ file
     - angle brackets for system includes
     - double quotes for local includes
     - project header files should be relative to the root project directory
